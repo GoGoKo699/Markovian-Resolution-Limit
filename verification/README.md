@@ -122,3 +122,7 @@ in [the common bounds](../science/intervention_bounds.md),
 [amplitude damping](../science/amplitude_damping.md),
 [general dissipators](../science/dissipators.md), and
 [Related work](../references/RELATED_WORK.md).
+
+## When coherent drift consumes part of the budget
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.

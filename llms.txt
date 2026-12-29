@@ -152,3 +152,10 @@ Preserve these distinctions:
   compensation with boundary-only access. They do not establish an obstruction
   for inside-cell controls or setting selection. Paid localization on an
   identifiable band does not itself change the physical compensation.
+
+## When coherent drift consumes part of the budget
+
+The [noncommuting drift theorem](science/extension.md) allows a known Hamiltonian of centered norm at most Λ/2 alongside optimally centered jumps. The same quadratic contact law holds for N ≥ 1 with both the drift and simulator charged. The zero-contact identity is a separate result for the original dissipative model.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

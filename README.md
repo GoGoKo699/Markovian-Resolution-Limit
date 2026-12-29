@@ -24,6 +24,12 @@ Here $`\Delta_N`$ is the distance to the closest microscopic model, maximized ov
 
 Thus a constant single-run distinguishing advantage has a worst-case contact cost proportional to $`(\Lambda/\nu)^2`$. The constants are universal and are not optimized.
 
+## When coherent drift consumes part of the budget
+
+The [noncommuting drift theorem](science/extension.md) allows a known Hamiltonian of centered norm at most Λ/2 alongside optimally centered jumps. The same quadratic contact law holds for N ≥ 1 with both the drift and simulator charged. The zero-contact identity is a separate result for the original dissipative model.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Results and physical scope
 
 | Result | Supported statement |

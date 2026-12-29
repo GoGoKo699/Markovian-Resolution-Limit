@@ -321,3 +321,9 @@ Each phase proceeds from local objects to a global explanation. The final sensin
 - **Sources:** [Principal argument](../science/interpretation.md#principal-argument-and-supporting-results); [Berk and corrected monotones](../references/RELATED_WORK.md#berk2023); [proof ingredients](../references/RELATED_WORK.md#how-the-ingredients-enter-the-proof); [verification scope](../verification/README.md); [sister scientific synthesis](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/interpretation.md).
 
 [rh]: https://arxiv.org/html/1104.5242v2
+
+## Apply the final milestone
+
+**Check the scale before transforming frames.** At h = cν/Λ², survival loss from the dissipator is c(ν/Λ)². The Hamiltonian has no first-order effect on this probability. Its quadratic contribution is at most order c²(ν/Λ)². In the converse, freezing the jump operators at the start of each cell would accumulate a first-order drift error. Averaging their dissipators retains the required cell accuracy.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
