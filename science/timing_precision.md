@@ -24,7 +24,7 @@ The frame depends on the number of pulses, not their displacement, and is absorb
 
 A **systematic displacement** is one fixed $`\delta_t`$ throughout the experiment. If it is known and the commanded pulse position can be adjusted, moving the command by $`-\delta_t`$ restores the midpoint with the same one-pulse contact count. This uses a calibrated timing setting. An unknown systematic displacement requires a specified calibration model; knowing an estimate does not supply an exact timing correction for free.
 
-The **hidden-jitter model** below instead has $`\delta_t=+d`$ or $`-d`$ with equal probabilities, independently in each pulsed cell, where $`0<d<h/2`$ is known. The realized signs are never available to the controller, and the fluctuations are independent of the unknown parameters, controls and earlier records. A pulsed cell always contains exactly one $`Z_S`$ pulse. There is no further contact within that cell, no adjustable pulse-position menu, and no physical retuning of the compensation.
+The **hidden-jitter model** below instead has $`\delta_t=+d`$ or $`-d`$ with equal probabilities, independently in each pulsed cell, where $`0\lt d\lt h/2`$ is known. The realized signs are never available to the controller, and the fluctuations are independent of the unknown parameters, controls and earlier records. A pulsed cell always contains exactly one $`Z_S`$ pulse. There is no further contact within that cell, no adjustable pulse-position menu, and no physical retuning of the compensation.
 
 At each cell entrance, a classical controller may choose a plain cell or this jittered-echo cell using its available record. Boundary operations on the sensor and protected memory may be adaptive, and all measurement outcomes are retained. For $`n`$ cells, the original contact accounting permits at most $`n-1`$ total nonterminal system contacts, of which at most $`m`$ are jittered interior pulses. Each nonterminal boundary instrument also counts. Initial preparation and terminal readout at $`T=nh`$ are free. The converse will relax the boundary-contact budget, which only strengthens it.
 
@@ -64,7 +64,7 @@ A parity measurement distinguishes $`L_0`$ from the combined odd branch, but doe
 
 ## Calibrated systematic displacement
 
-For each fixed known $`0<|\delta_t|<h/2`$, a menu of plain cells and cells pulsed at $`h/2+\delta_t`$ retains quadratic **global** precision on some fixed sufficiently small band around compensation. The known displacement is supplied as part of the device specification; this is not a theorem for learning an unknown displacement. Retiming is not needed for this assertion. The signal-generator bound supplies the matching inverse-quadratic risk lower order.
+For each fixed known $`0\lt |\delta_t|\lt h/2`$, a menu of plain cells and cells pulsed at $`h/2+\delta_t`$ retains quadratic **global** precision on some fixed sufficiently small band around compensation. The known displacement is supplied as part of the device specification; this is not a theorem for learning an unknown displacement. Retiming is not needed for this assertion. The signal-generator bound supplies the matching inverse-quadratic risk lower order.
 
 Write $`z=2g\delta_t`$. Near $`\epsilon=0`$, $`w`$ has a fixed nonzero sign. Absorb that sign into the flip branch's scalar phase and define smooth known functions
 
@@ -112,7 +112,7 @@ This follows by commuting the known $`Z`$ rotations past successive flips; the s
 \mu_{\delta_t}=\frac{p_{\rm p}f_{\rm e}-p_{\rm e}f_{\rm p}}{p_{\rm e}+p_{\rm p}}>0.
 ```
 
-For completeness, a parameter-independent acceptance event can be certified as follows. Freeze each transition reward at zero and let $`D_{\mathcal R}^0`$ be its sum over $`L`$ cells. By continuity, shrink the frequency band, independently of $`L`$, so that the two-state parity chain has $`p_{\rm e}<p_{\rm p}<1/2`$, the stationary mean of this frozen reward is at least $`3\mu_{\delta_t}/4`$, and its even-minus-odd conditional mean is positive. Its mean starting even is then at least $`3\mu_{\delta_t}L/4`$, including the nonnegative transient term.
+For completeness, a parameter-independent acceptance event can be certified as follows. Freeze each transition reward at zero and let $`D_{\mathcal R}^0`$ be its sum over $`L`$ cells. By continuity, shrink the frequency band, independently of $`L`$, so that the two-state parity chain has $`p_{\rm e}\lt p_{\rm p}\lt 1/2`$, the stationary mean of this frozen reward is at least $`3\mu_{\delta_t}/4`$, and its even-minus-odd conditional mean is positive. Its mean starting even is then at least $`3\mu_{\delta_t}L/4`$, including the nonnegative transient term.
 
 The frozen transition reward is uniformly bounded by a constant $`M`$. If $`\rho<1`$ bounds the chain's nontrivial eigenvalue uniformly on the band, conditioning across the intervening transitions bounds its covariance sum by $`VL`$, where one may take $`V=M^2[1+2/(1-\rho)]`$. Thus Chebyshev's inequality and the final-even probability of at least $`1/2`$ imply
 
@@ -131,7 +131,7 @@ An active cell uses at most one interior pulse and one boundary instrument. Taki
 
 The [matching minimax law](hidden_jitter_precision.md) gives the dependence on jitter size and pulse allowance jointly. This section supplies the gauge used in its converse and explains the fixed-jitter regime.
 
-Use the companion's [fixed identifiable band](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/microscopic_identifiability.md). Choose fixed $`\chi<r_*<\pi/4`$ and put
+Use the companion's [fixed identifiable band](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/microscopic_identifiability.md). Choose fixed $`\chi\lt r_*\lt \pi/4`$ and put
 
 ```math
 E=\frac2h\sqrt{r_*^2-\chi^2},
@@ -141,7 +141,7 @@ E=\frac2h\sqrt{r_*^2-\chi^2},
 
 The full interaction norm is at most $`r_*/h`$ on this nonshrinking interval. Let $`R^*_{n,m}(d;\Omega)`$ be the infimum, over the timing-menu protocols just defined and all estimators, of the worst-case squared frequency error over $`\omega\in\Omega`$ and the shared $`\phi`$.
 
-For every fixed $`0<d<h/2`$,
+For every fixed $`0\lt d\lt h/2`$,
 
 ```math
 R^*_{n,m}(d;\Omega)=\Theta(n^{-1}),
@@ -183,7 +183,7 @@ For the jittered cell set $`p=w^2+x^2`$ and $`a=uv'-vu'`$. In the three-Kraus re
 \beta=i\sum_jL_j^\dagger\dot L_j=(a-pk)Z_S.
 ```
 
-For $`\epsilon>0`$ on the chosen interval, $`w,x>0`$: indeed $`0<2Rd<Rh<\pi/4`$ and $`\cos(2Rd)>\cos(Rh)`$. The two odd Kraus operators obey $`L_1^\dagger L_2=iwxZ_S`$. An environment gauge with Hermitian matrix entries
+For $`\epsilon>0`$ on the chosen interval, $`w,x>0`$: indeed $`0\lt 2Rd\lt Rh\lt \pi/4`$ and $`\cos(2Rd)>\cos(Rh)`$. The two odd Kraus operators obey $`L_1^\dagger L_2=iwxZ_S`$. An environment gauge with Hermitian matrix entries
 
 ```math
 G_{12}=it_G,\qquad G_{21}=-it_G,\qquad
@@ -235,7 +235,7 @@ A prior away from zero is legitimate for worst-case risk over the full band. The
 
 ### A necessary accuracy scale
 
-The same proof gives a bound uniform as jitter shrinks. Fix $`0<d_{\max}<h/2`$ and the positive prior interval above, and write $`\xi=d/h`$. For $`0<d\le d_{\max}`$, $`w`$ is bounded below by a positive constant times $`\xi`$, while $`x`$ is bounded below by a positive constant independent of $`d`$. The other coefficients, their derivatives and the plain-cell nuisance slope are uniformly bounded. Hence the plain-cell derivative norm is at most $`C_0h^2`$ and the gauged jitter-cell norm is at most $`C_1h^2/\xi^2`$, for constants independent of $`n,m,d`$.
+The same proof gives a bound uniform as jitter shrinks. Fix $`0\lt d_{\max}\lt h/2`$ and the positive prior interval above, and write $`\xi=d/h`$. For $`0\lt d\le d_{\max}`$, $`w`$ is bounded below by a positive constant times $`\xi`$, while $`x`$ is bounded below by a positive constant independent of $`d`$. The other coefficients, their derivatives and the plain-cell nuisance slope are uniformly bounded. Hence the plain-cell derivative norm is at most $`C_0h^2`$ and the gauged jitter-cell norm is at most $`C_1h^2/\xi^2`$, for constants independent of $`n,m,d`$.
 
 The hard bound of $`m`$ jittered cells holds on every controller history, so orthogonality charges their expected number by at most $`m`$. After enlarging a fixed constant $`C`$,
 
