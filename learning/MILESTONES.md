@@ -324,6 +324,6 @@ Each phase proceeds from local objects to a global explanation. The final sensin
 
 ## Apply the final milestone
 
-**Check the scale before transforming frames.** At h = cν/Λ², survival loss from the dissipator is c(ν/Λ)². The Hamiltonian has no first-order effect on this probability. Its quadratic contribution is at most order c²(ν/Λ)². In the converse, freezing the jump operators at the start of each cell would accumulate a first-order drift error. Averaging their dissipators retains the required cell accuracy.
+**Check the scale before transforming frames.** At h = cν/Λ², survival loss from the dissipator is c(ν/Λ)². The Hamiltonian has no first-order effect on this probability. Its quadratic contribution is at most order c²(ν/Λ)². In the converse, freezing the jump operators at the start of each cell can accumulate a first-order drift error. Averaging their dissipators retains the required cell accuracy.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)

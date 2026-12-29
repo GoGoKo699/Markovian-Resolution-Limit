@@ -33,9 +33,9 @@ The topic labels in this table summarize the relevant material; they are not a s
 | Eq. (46) uses rates $`\gamma_k(t)`$ and operators $`V_k(t)`$. | In the homogeneous case, first absorb rates as $`L_k=\sqrt{\gamma_k}\,V_k`$. The optimally centered jumps $`M_k`$ require a further step; see below. |
 | $`K_\alpha`$ are Kraus operators in §4.2. | $`A_0,B_j`$ label exact-cell Kraus operators; $`K(t)`$ or $`K_{\delta_{\rm c}}`$ is instead a Hamiltonian. |
 | §4.3 uses an induced trace norm. | Reference-assisted comparisons use the diamond norm, and observable distances include the factor $`1/2`$. |
-| §6 separates local Hamiltonians from $`V`$; weak coupling introduces $`\alpha V`$. | The bound $`\|K(t)\|_\infty\le\Lambda`$ charges **all** system-affecting terms. Only bath-only dynamics is free. |
+| §6 separates local Hamiltonians from $`V`$; weak coupling introduces $`\alpha V`$. | The bound $`\lVert K(t)\rVert_\infty\le\Lambda`$ charges **all** system-affecting terms. Only bath-only dynamics is free. |
 
-The generator translation does not remove a coherent term. Locally, the theorem requires
+The generator translation does not remove a coherent term. The original exact collision-cell theorem requires
 
 ```math
 \mathcal L(X)=\sum_k\left(M_kXM_k^\dagger
@@ -67,3 +67,5 @@ The companion's [recorded-phase estimator](https://github.com/GoGoKo699/Noise-Ra
 The [main operational statement](../science/dissipators.md#2-operational-statement) is the canonical resolution theorem. The [physical interpretation](../science/interpretation.md) explains its coupling cost and limits, and [Related work](../references/RELATED_WORK.md#how-the-ingredients-enter-the-proof) identifies the inherited ingredients.
 
 Continue with the [connected tutorial](TUTORIAL.md), the [30-milestone map](MILESTONES.md), or the [main reading routes](../README.md).
+
+The [charged drift argument](../science/extension.md) covers an additional coherent term that consumes at most half the Hamiltonian budget. It controls adaptive tests with one or more interventions without assuming exact matching at cell boundaries.
