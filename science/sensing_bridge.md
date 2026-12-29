@@ -16,7 +16,7 @@ N_\phi=\cos\phi\,X_S+\sin\phi\,Y_S,
 \Pi=\frac{I+Z_SZ_A}{2}.
 ```
 
-The unknown angle is shared by both settings and all trials. The Markov prediction at selected rate $`\gamma\in\{a,b\}`$, with $`0<a<b`$, is
+The unknown angle is shared by both settings and all trials. The Markov prediction at selected rate $`\gamma\in\{a,b\}`$, with $`0\lt a\lt b`$, is
 
 ```math
 \mathcal L_{\epsilon,\phi,\gamma}(\rho)
@@ -419,7 +419,7 @@ Consequently any frequency estimator has the same output law at the two frequenc
 
 Thus the boundary-only minimax squared error over any domain containing this pair is at least $`d^2/4`$, uniformly in the number of cells. This is an exact indistinguishability statement, not a consequence of small local Fisher information.
 
-A fixed band around compensation admits a positive result. The companion [microscopic identifiability theorem](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/microscopic_identifiability.md) chooses any fixed $`\chi<r_*<\pi/4`$ and defines
+A fixed band around compensation admits a positive result. The companion [microscopic identifiability theorem](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/microscopic_identifiability.md) chooses any fixed $`\chi\lt r_*\lt \pi/4`$ and defines
 
 ```math
 E=\frac2h\sqrt{r_*^2-\chi^2},

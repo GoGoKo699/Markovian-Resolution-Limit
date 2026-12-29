@@ -4,7 +4,7 @@ This page supplies the common estimates used by the collision constructions and 
 
 ## Memory-only controller normal form
 
-Consider an interval with fixed boundaries $`b<e`$, after any common operations assigned to $`b`$. Before the first contact with $`S`$ in this interval, the tester may manipulate and measure its protected memory $`R`$, and use those outcomes to choose when that contact will occur. Stop collecting these memory-only operations at the first system contact or at $`e`$, whichever comes first. The collected controller can be represented by a single instrument on $`R`$ at time $`b`$, whose classical outcome specifies the first contact time and the accumulated local record. Include an outcome for no contact in the open interval $`(b,e)`$. No operation beyond $`e`$ is moved to $`b`$.
+Consider an interval with fixed boundaries $`b\lt e`$, after any common operations assigned to $`b`$. Before the first contact with $`S`$ in this interval, the tester may manipulate and measure its protected memory $`R`$, and use those outcomes to choose when that contact will occur. Stop collecting these memory-only operations at the first system contact or at $`e`$, whichever comes first. The collected controller can be represented by a single instrument on $`R`$ at time $`b`$, whose classical outcome specifies the first contact time and the accumulated local record. Include an outcome for no contact in the open interval $`(b,e)`$. No operation beyond $`e`$ is moved to $`b`$.
 
 To prove this for a finite protocol tree, fix a branch of its memory-only operations. Each map on that branch acts on $`R`$ alone. For any joint $`SE`$ propagator and any branch map $`\mathcal A_R`$,
 
@@ -72,7 +72,7 @@ D_j=S_j\dot V_jP_{j,1}|\psi_j\rangle.
 
 The states $`|\psi_j\rangle`$ in these source terms are the undifferentiated prefix states. Their own parameter dependence is already accounted for by the earlier source terms. Entrance instruments add no derivative because they are parameter independent.
 
-For $`i<j`$, cancel the common future isometries in $`\langle C_i,C_j\rangle`$. The remaining overlap contains $`V_j^\dagger\dot V_jP_{j,0}=0`$, so the two inactive sources are orthogonal. Writing $`p_j=\|P_{j,1}\psi_j\|^2`$ gives
+For $`i\lt j`$, cancel the common future isometries in $`\langle C_i,C_j\rangle`$. The remaining overlap contains $`V_j^\dagger\dot V_jP_{j,0}=0`$, so the two inactive sources are orthogonal. Writing $`p_j=\|P_{j,1}\psi_j\|^2`$ gives
 
 ```math
 \left\|\sum_j C_j\right\|^2

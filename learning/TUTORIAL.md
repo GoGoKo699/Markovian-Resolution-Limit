@@ -496,7 +496,7 @@ branches; an expected contact count would be a different model.
 ### What the timing record reveals
 
 For a known fixed displacement $`\delta_t`$ from the midpoint, with
-$`|\delta_t|<h/2`$, each parity branch remains proportional to a unitary.
+$`|\delta_t|\lt h/2`$, each parity branch remains proportional to a unitary.
 Its axis shift is a known function of frequency. The retained record still
 specifies the phase, and the plain/pulsed menu preserves quadratic global
 precision on a suitable band when the interior-contact allowance is linear

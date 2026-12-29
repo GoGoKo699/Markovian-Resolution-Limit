@@ -295,7 +295,7 @@ Each phase proceeds from local objects to a global explanation. The final sensin
 ### M28 — Known systematic displacement as supplied information
 
 - **Central question:** Why can a fixed timing displacement preserve quadratic global precision?
-- **Understanding target:** For each supplied known $`0<|\delta_t|<h/2`$, a plain/displaced-one-pulse menu retains pure conditional branches. The flip axis has a known frequency-dependent shift relative to the common unknown direction; even records still cancel that direction. Their exact phases support quadratic global precision on a suitable fixed band when the interior-contact allowance is linear in $`n`$. Retiming is not required for this construction.
+- **Understanding target:** For each supplied known $`0\lt |\delta_t|\lt h/2`$, a plain/displaced-one-pulse menu retains pure conditional branches. The flip axis has a known frequency-dependent shift relative to the common unknown direction; even records still cancel that direction. Their exact phases support quadratic global precision on a suitable fixed band when the interior-contact allowance is linear in $`n`$. Retiming is not required for this construction.
 - **Earlier dependencies and story role:** Uses [M25](#m25), [M26](#m26), and [M27](#m27). It identifies the timing information needed by the positive extension.
 - **Conceptual connection:** The displacement is supplied in the device specification. Learning an unknown offset needs a calibration model and a charged cost; the theorem provides neither free knowledge nor an exact correction from an estimate. Constants need not stay uniform as the fixed displacement approaches zero or either cell endpoint.
 - **Sources:** [Exact displaced instrument](../science/timing_precision.md#exact-displaced-and-averaged-instruments); [known-displacement theorem](../science/timing_precision.md#calibrated-systematic-displacement); [timing tutorial](TUTORIAL.md#what-the-timing-record-reveals).
@@ -321,3 +321,9 @@ Each phase proceeds from local objects to a global explanation. The final sensin
 - **Sources:** [Principal argument](../science/interpretation.md#principal-argument-and-supporting-results); [Berk and corrected monotones](../references/RELATED_WORK.md#berk2023); [proof ingredients](../references/RELATED_WORK.md#how-the-ingredients-enter-the-proof); [verification scope](../verification/README.md); [sister scientific synthesis](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/main/science/interpretation.md).
 
 [rh]: https://arxiv.org/html/1104.5242v2
+
+## Apply the final milestone
+
+**Check the scale before transforming frames.** At h = cν/Λ², survival loss from the dissipator is c(ν/Λ)². The Hamiltonian has no first-order effect on this probability. Its quadratic contribution is at most order c²(ν/Λ)². In the converse, freezing the jump operators at the start of each cell can accumulate a first-order drift error. Averaging their dissipators retains the required cell accuracy.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)
